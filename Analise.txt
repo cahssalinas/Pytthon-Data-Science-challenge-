@@ -1,0 +1,33 @@
+                       **Analise**
+O propósito deste estudo é realizar o benchmarking de desempenho das quatro unidades operacionais para subsidiar a tomada de decisão estratégica quanto ao desinvestimento (venda) de ativos. A análise fundamenta-se nos seguintes indicadores-chave (KPIs):
+
+Rentabilidade: Faturamento acumulado (MM).
+
+Mix de Produtos: Volume de vendas por categoria e itens individuais.
+
+Satisfação do Cliente: Score médio de avaliações.
+
+Logística: Custo médio de frete por unidade.
+
+                     **Análise de Resultados**
+Faturamento e Rentabilidade: A Loja 1 lidera o faturamento total, apresentando a maior performance comercial. A Loja 4 demonstra o desempenho mais retraído, posicionando-se no quartil inferior de receita.
+
+Desempenho por Categoria: No volume médio de vendas por nicho, a Loja 4 destaca-se negativamente como a única unidade a operar abaixo da média global do grupo.
+
+Experiência do Cliente: As Lojas 2 e 3 apresentam os melhores índices de satisfação. Embora a Loja 1 e a Loja 4 possuam scores semelhantes, ambas ficam aquém das demais em termos de reputação.
+
+Eficiência Logística: No quesito frete, a Loja 4 detém a operação mais enxuta (menor custo), seguida pela Loja 3. A Loja 1 apresenta o maior custo logístico médio.
+
+Volume de Giro: A Loja 2 possui a maior média de vendas de produtos, enquanto a Loja 3 registra o menor giro médio de itens no catálogo.
+
+                 **Síntese Comparativa e Inconsistências**
+Ao cruzar os dados, observa-se que as Lojas 2 e 3 mantêm uma performance resiliente e equilibrada em quase todos os indicadores. Já as Lojas 1 e 4 apresentam alta volatilidade:
+
+A Loja 1 compensa sua inconsistência de avaliações com um volume de vendas e lucro expressivos.
+
+A Loja 4 demonstra fragilidade estrutural, alternando bons índices logísticos com resultados de venda e faturamento insatisfatórios.
+
+                **Parecer Técnico e Recomendação Final**
+Com base nos dados analisados, recomenda-se o desinvestimento da Loja 4.
+
+*Justificativa:* Apesar da eficiência no custo de frete, a unidade apresenta a menor rentabilidade acumulada, desempenho por categoria abaixo da média e alta oscilação nos indicadores de performance. Diante do cenário de necessidade de venda de um ativo, a Loja 4 representa o maior risco operacional e o menor retorno sobre investimento para o grupo.
